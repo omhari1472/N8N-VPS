@@ -1,0 +1,85 @@
+# Environment and secrets
+# Note: config/.env.example is intentionally NOT ignored
+config/.env
+docker/docker-compose.override.yml
+
+# Data directories - contains sensitive workflow data and database
+data/
+*.db
+*.sqlite
+*.sqlite3
+
+# Backups - may contain sensitive data
+backups/
+*.tar.gz
+
+# Logs
+logs/
+*.log
+
+# Temporary files
+tmp/
+temp/
+*.tmp
+
+# OS files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+*.swp
+*.swo
+*~
+
+# IDE
+.vscode/
+.idea/
+*.sublime-*
+
+# Docker volumes
+docker-volume-data/
+
+# Node modules (if any local development)
+node_modules/
+package-lock.json
+yarn.lock
+
+# Python (if any scripts)
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+*.egg-info/
+
+# Backup files
+*.bak
+*.backup
+*.old
+
+# Compressed files
+*.zip
+*.tar
+*.tar.gz
+*.tgz
+
+# Security
+*.key
+*.pem
+*.crt
+*.cert
+*.p12
+*.pfx
+*.jks
+
+# Environment specific
+.env.local
+.env.*.local
+.env.production
+.env.staging
+
